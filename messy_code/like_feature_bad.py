@@ -13,3 +13,5 @@ def do_lk(u, v):
     print("Kirim notif ke " + n + " jam " + str(datetime.datetime.now()))
     print("sukses like")
     return True
+
+do_lk("1", "101")
