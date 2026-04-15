@@ -1,5 +1,5 @@
-from model import save_user_like, update_video_likes, get_video_owner
-from service import send_notification
+from clean_code.model import save_user_like, update_video_likes, get_video_owner
+from clean_code.service import send_notification
 
 def is_logged_in(user_id):
     return user_id != ""
